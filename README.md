@@ -6,6 +6,13 @@ Mỗi 5h sáng, một câu động lực mới được tự động thêm bởi
 
 ---
 
+**[2026-11-28 05:00 ICT]**
+
+* **VI**: Bạn bế tắc vì bạn đang trong vấn đề. Góc nhìn từ bên ngoài thấy giải pháp. Hôm nay, hỏi ai đó.
+* **EN**: You're stuck because you're inside the problem. An outside view sees the solution. Today, ask someone.
+
+---
+
 **[2026-11-27 05:00 ICT]**
 
 * **VI**: Bạn mù về những gì bạn nhìn hàng ngày. Mắt lạ mở con mắt bạn. Hôm nay, nói vấn đề của bạn với ai đó.
