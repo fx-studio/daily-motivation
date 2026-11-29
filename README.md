@@ -6,6 +6,13 @@ Mỗi 5h sáng, một câu động lực mới được tự động thêm bởi
 
 ---
 
+**[2026-11-29 05:00 ICT]**
+
+* **VI**: Trực giác bắt được cái logic bỏ sót. Khi cái gì đó cảm thấy sai, hãy lắng nghe. Hôm nay, hành động dựa trên một cảm giác.
+* **EN**: Your instinct catches what your logic misses. When something feels off, listen. Today, act on one feeling.
+
+---
+
 **[2026-11-28 05:00 ICT]**
 
 * **VI**: Bạn bế tắc vì bạn đang trong vấn đề. Góc nhìn từ bên ngoài thấy giải pháp. Hôm nay, hỏi ai đó.
