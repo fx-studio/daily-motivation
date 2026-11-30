@@ -6,6 +6,13 @@ Mỗi 5h sáng, một câu động lực mới được tự động thêm bởi
 
 ---
 
+**[2026-11-30 05:00 ICT]**
+
+* **VI**: Một nhiệm vụ vô hạn cảm thấy bất khả thi. Đặt hạn chót trước khi bạn bắt đầu. Hôm nay, giới hạn thời gian cho cái gì đó.
+* **EN**: An infinite task feels impossible. Set a deadline before you start. Today, give something a time limit.
+
+---
+
 **[2026-11-29 05:00 ICT]**
 
 * **VI**: Trực giác bắt được cái logic bỏ sót. Khi cái gì đó cảm thấy sai, hãy lắng nghe. Hôm nay, hành động dựa trên một cảm giác.
