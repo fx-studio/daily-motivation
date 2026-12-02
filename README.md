@@ -6,6 +6,13 @@ Mỗi 5h sáng, một câu động lực mới được tự động thêm bởi
 
 ---
 
+**[2026-12-02 05:00 ICT]**
+
+* **VI**: Một thói quen nhỏ, lặp lại hàng ngày, sẽ tích lũy. Sự nhất quán buồn tẻ nhưng hoạt động. Hôm nay, hãy buồn tẻ.
+* **EN**: One small habit, repeated daily, compounds. Consistency is boring, but boring works. Today, be boring.
+
+---
+
 **[2026-12-01 05:00 ICT]**
 
 * **VI**: Xong là động lực. Hoàn hảo là cát lún. Hôm nay, hãy xong đi.
