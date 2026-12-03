@@ -6,6 +6,13 @@ Mỗi 5h sáng, một câu động lực mới được tự động thêm bởi
 
 ---
 
+**[2026-12-03 05:00 ICT]**
+
+* **VI**: Vấn đề lớn tê liệt khi bạn nhìn toàn bộ. Bắt đầu với mảnh nhỏ nhất. Hôm nay, không nhìn xa, chỉ bước tiếp theo.
+* **EN**: Big problems paralyze when you see the whole. Start with the smallest piece. Today, don't see far—just the next step.
+
+---
+
 **[2026-12-02 05:00 ICT]**
 
 * **VI**: Một thói quen nhỏ, lặp lại hàng ngày, sẽ tích lũy. Sự nhất quán buồn tẻ nhưng hoạt động. Hôm nay, hãy buồn tẻ.
