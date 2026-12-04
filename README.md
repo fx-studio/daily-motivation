@@ -6,6 +6,13 @@ Mỗi 5h sáng, một câu động lực mới được tự động thêm bởi
 
 ---
 
+**[2026-12-04 05:00 ICT]**
+
+* **VI**: Trước khi viết code, biết hoàn thành trông như thế nào. Năm phút rõ ràng tiết kiệm một giờ lạc lối.
+* **EN**: Before you code, know what done looks like. Five minutes of clarity saves an hour of wandering.
+
+---
+
 **[2026-12-03 05:00 ICT]**
 
 * **VI**: Vấn đề lớn tê liệt khi bạn nhìn toàn bộ. Bắt đầu với mảnh nhỏ nhất. Hôm nay, không nhìn xa, chỉ bước tiếp theo.
