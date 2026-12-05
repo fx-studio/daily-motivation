@@ -6,6 +6,13 @@ Mỗi 5h sáng, một câu động lực mới được tự động thêm bởi
 
 ---
 
+**[2026-12-05 05:00 ICT]**
+
+* **VI**: Review code không phải để tìm lỗi. Nó là để học cách ai đó suy nghĩ. Hôm nay, thực sự đọc một review.
+* **EN**: Code reviews aren't bug hunts. They're how you learn to think like others. Today, really study one.
+
+---
+
 **[2026-12-04 05:00 ICT]**
 
 * **VI**: Trước khi viết code, biết hoàn thành trông như thế nào. Năm phút rõ ràng tiết kiệm một giờ lạc lối.
