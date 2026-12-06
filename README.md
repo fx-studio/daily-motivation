@@ -6,6 +6,13 @@ Mỗi 5h sáng, một câu động lực mới được tự động thêm bởi
 
 ---
 
+**[2026-12-06 05:00 ICT]**
+
+* **VI**: Thất bại dạy nhanh. Thành công dạy sâu. Hôm nay, hiểu tại sao một việc hoạt động.
+* **EN**: Failure teaches fast. Success teaches deep. Today, understand why something worked.
+
+---
+
 **[2026-12-05 05:00 ICT]**
 
 * **VI**: Review code không phải để tìm lỗi. Nó là để học cách ai đó suy nghĩ. Hôm nay, thực sự đọc một review.
