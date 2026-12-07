@@ -6,6 +6,13 @@ Mỗi 5h sáng, một câu động lực mới được tự động thêm bởi
 
 ---
 
+**[2026-12-08 05:13 ICT]**
+
+* **VI**: Để hiểu hệ thống, theo dõi một yêu cầu qua nó. Thấy cả trước khi học phần riêng. Hôm nay, theo dõi một luồng.
+* **EN**: To understand a system, trace one request through it. See the whole before learning the parts. Today, follow one flow.
+
+---
+
 **[2026-12-06 05:00 ICT]**
 
 * **VI**: Thất bại dạy nhanh. Thành công dạy sâu. Hôm nay, hiểu tại sao một việc hoạt động.
