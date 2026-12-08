@@ -6,6 +6,13 @@ Mỗi 5h sáng, một câu động lực mới được tự động thêm bởi
 
 ---
 
+**[2026-12-08 05:00 ICT]**
+
+* **VI**: Luyện tập không tạo ra hoàn hảo—nó tạo ra sự vĩnh viễn. Hôm nay, lặp lại một điều bạn vừa học ba lần.
+* **EN**: Practice doesn't make perfect—it makes permanent. Today, repeat something you just learned three times.
+
+---
+
 **[2026-12-08 05:13 ICT]**
 
 * **VI**: Để hiểu hệ thống, theo dõi một yêu cầu qua nó. Thấy cả trước khi học phần riêng. Hôm nay, theo dõi một luồng.
