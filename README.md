@@ -6,6 +6,13 @@ Mỗi 5h sáng, một câu động lực mới được tự động thêm bởi
 
 ---
 
+**[2026-12-09 05:00 ICT]**
+
+* **VI**: Chăm sóc một mảnh nhỏ hôm nay tích lũy thành hệ thống tuyệt vời. Hôm nay, chọn một phần và chủ động sở hữu nó.
+* **EN**: Caring for one small part today accumulates into a great system. Today, choose one thing and actively own it.
+
+---
+
 **[2026-12-08 05:00 ICT]**
 
 * **VI**: Luyện tập không tạo ra hoàn hảo—nó tạo ra sự vĩnh viễn. Hôm nay, lặp lại một điều bạn vừa học ba lần.
