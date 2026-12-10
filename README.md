@@ -6,6 +6,13 @@ Mỗi 5h sáng, một câu động lực mới được tự động thêm bởi
 
 ---
 
+**[2026-12-10 05:00 ICT]**
+
+* **VI**: Bực bội là phản hồi. Nếu cái gì đó làm bạn bực bội sửa hai lần, nó bị hỏng bởi thiết kế, không phải tai nạn. Hôm nay, lắng nghe nó.
+* **EN**: Frustration is feedback. If something frustrates you to fix twice, it's broken by design, not accident. Today, listen to it.
+
+---
+
 **[2026-12-09 05:00 ICT]**
 
 * **VI**: Chăm sóc một mảnh nhỏ hôm nay tích lũy thành hệ thống tuyệt vời. Hôm nay, chọn một phần và chủ động sở hữu nó.
