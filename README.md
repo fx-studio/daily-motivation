@@ -6,6 +6,13 @@ Mỗi 5h sáng, một câu động lực mới được tự động thêm bởi
 
 ---
 
+**[2026-12-11 05:00 ICT]**
+
+* **VI**: Quy trình đánh bại tài năng. Một phương pháp lặp lại hoạt động hơn một sự không nhất quán tuyệt vời. Hôm nay, thiết kế một thứ để lặp lại.
+* **EN**: Process beats genius. A repeatable method works more than a brilliant inconsistency. Today, design one thing to repeat.
+
+---
+
 **[2026-12-10 05:00 ICT]**
 
 * **VI**: Bực bội là phản hồi. Nếu cái gì đó làm bạn bực bội sửa hai lần, nó bị hỏng bởi thiết kế, không phải tai nạn. Hôm nay, lắng nghe nó.
