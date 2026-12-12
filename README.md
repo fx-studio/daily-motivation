@@ -6,6 +6,13 @@ Mỗi 5h sáng, một câu động lực mới được tự động thêm bởi
 
 ---
 
+**[2026-12-12 05:00 ICT]**
+
+* **VI**: Code là sự giao tiếp trước tiên—máy tính chỉ thực hiện nó. Hôm nay, viết cho mọi người.
+* **EN**: Code is communication first—computers just execute it. Today, write for people.
+
+---
+
 **[2026-12-11 05:00 ICT]**
 
 * **VI**: Quy trình đánh bại tài năng. Một phương pháp lặp lại hoạt động hơn một sự không nhất quán tuyệt vời. Hôm nay, thiết kế một thứ để lặp lại.
