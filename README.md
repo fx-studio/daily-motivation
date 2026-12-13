@@ -6,6 +6,13 @@ Mỗi 5h sáng, một câu động lực mới được tự động thêm bởi
 
 ---
 
+**[2026-12-14 05:00 ICT]**
+
+* **VI**: Gần như sẵn sàng là kẻ thù. Sẵn sàng đủ tốt ngay bây giờ. Hôm nay, bắt đầu.
+* **EN**: Almost ready is the enemy. Ready enough is now. Today, start.
+
+---
+
 **[2026-12-12 05:00 ICT]**
 
 * **VI**: Code là sự giao tiếp trước tiên—máy tính chỉ thực hiện nó. Hôm nay, viết cho mọi người.
