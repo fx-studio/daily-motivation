@@ -6,6 +6,13 @@ Mỗi 5h sáng, một câu động lực mới được tự động thêm bởi
 
 ---
 
+**[2026-12-15 05:12 ICT]**
+
+* **VI**: Công việc sâu không phải xa xỉ—nó là công cụ duy nhất giải quyết vấn đề khó. Hôm nay, giành một khối thời gian không gián đoạn.
+* **EN**: Deep work isn't a luxury—it's the only tool that solves hard problems. Today, claim one unbroken block of time.
+
+---
+
 **[2026-12-14 05:00 ICT]**
 
 * **VI**: Gần như sẵn sàng là kẻ thù. Sẵn sàng đủ tốt ngay bây giờ. Hôm nay, bắt đầu.
