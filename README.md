@@ -6,6 +6,13 @@ Mỗi 5h sáng, một câu động lực mới được tự động thêm bởi
 
 ---
 
+**[2026-12-16 05:12 ICT]**
+
+* **VI**: Chuyên gia xây dựng từ những bước thận trọng, không phải những bước to. Hôm nay, bước nhỏ nhưng cẩn thận.
+* **EN**: Experts build from deliberate steps, not big leaps. Today, take one small, careful step.
+
+---
+
 **[2026-12-15 05:12 ICT]**
 
 * **VI**: Công việc sâu không phải xa xỉ—nó là công cụ duy nhất giải quyết vấn đề khó. Hôm nay, giành một khối thời gian không gián đoạn.
