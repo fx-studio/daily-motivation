@@ -6,6 +6,13 @@ Mỗi 5h sáng, một câu động lực mới được tự động thêm bởi
 
 ---
 
+**[2026-12-17 05:08 ICT]**
+
+* **VI**: Great code và terrible code khác nhau nhất ở nơi không ai nhìn thấy—xử lý lỗi, trường hợp biên, chi tiết vô hình. Hôm nay, xây dựng một lưới an toàn mà không ai yêu cầu.
+* **EN**: Great code and terrible code differ most where nobody sees—error handling, edge cases, invisible details. Today, build one safety net nobody asked for.
+
+---
+
 **[2026-12-16 05:12 ICT]**
 
 * **VI**: Chuyên gia xây dựng từ những bước thận trọng, không phải những bước to. Hôm nay, bước nhỏ nhưng cẩn thận.
