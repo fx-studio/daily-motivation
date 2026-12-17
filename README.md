@@ -6,6 +6,13 @@ Mỗi 5h sáng, một câu động lực mới được tự động thêm bởi
 
 ---
 
+**[2026-12-18 05:07 ICT]**
+
+* **VI**: Câu hỏi "ngu ngộ" bạn tránh hỏi thường chứa đáp án cho vấn đề bạn gặp. Hôm nay, hãy hỏi nó.
+* **EN**: The "dumb" question you're avoiding usually holds the answer to your problem. Today, ask it.
+
+---
+
 **[2026-12-17 05:08 ICT]**
 
 * **VI**: Great code và terrible code khác nhau nhất ở nơi không ai nhìn thấy—xử lý lỗi, trường hợp biên, chi tiết vô hình. Hôm nay, xây dựng một lưới an toàn mà không ai yêu cầu.
