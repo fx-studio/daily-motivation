@@ -6,6 +6,13 @@ Mỗi 5h sáng, một câu động lực mới được tự động thêm bởi
 
 ---
 
+**[2026-12-20 05:07 ICT]**
+
+* **VI**: Bạn sẽ nhanh hơn ngày mai nếu nghỉ ngơi hôm nay. Tiến bộ cần nhịp điệu, không chỉ sức lực.
+* **EN**: You'll move faster tomorrow if you rest today. Progress demands rhythm, not just effort.
+
+---
+
 **[2026-12-19 05:07 ICT]**
 
 * **VI**: Bây giờ nó trông không quan trọng. Lặp lại một ngàn lần, nó trở thành DNA của dự án. Hôm nay, chọn những gì bạn muốn lặp lại.
