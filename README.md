@@ -6,6 +6,13 @@ Mỗi 5h sáng, một câu động lực mới được tự động thêm bởi
 
 ---
 
+**[2026-12-21 05:07 ICT]**
+
+* **VI**: Lựa chọn dễ dàng hôm nay trở thành kiến trúc khó khăn ngày mai. Hôm nay, hãy lựa chọn như bạn sẽ sống với nó mãi mãi.
+* **EN**: Easy choices today become hard architecture tomorrow. Today, choose as if you'll live with it forever.
+
+---
+
 **[2026-12-20 05:07 ICT]**
 
 * **VI**: Bạn sẽ nhanh hơn ngày mai nếu nghỉ ngơi hôm nay. Tiến bộ cần nhịp điệu, không chỉ sức lực.
