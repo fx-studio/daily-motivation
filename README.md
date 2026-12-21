@@ -6,6 +6,13 @@ Mỗi 5h sáng, một câu động lực mới được tự động thêm bởi
 
 ---
 
+**[2026-12-22 05:10 ICT]**
+
+* **VI**: Công việc được gửi đến từ sự xuất hiện vào những ngày bạn không muốn. Hôm nay, hãy xuất hiện.
+* **EN**: Shipped work comes from showing up on the days you don't want to. Today, show up.
+
+---
+
 **[2026-12-21 05:07 ICT]**
 
 * **VI**: Lựa chọn dễ dàng hôm nay trở thành kiến trúc khó khăn ngày mai. Hôm nay, hãy lựa chọn như bạn sẽ sống với nó mãi mãi.
