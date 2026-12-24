@@ -6,6 +6,13 @@ Mỗi 5h sáng, một câu động lực mới được tự động thêm bởi
 
 ---
 
+**[2026-12-25 05:07 ICT]**
+
+* **VI**: Nhanh không phải luôn tốt. Đúng đắn chậm hơn vội vàng sai. Hôm nay, chọn đúng đắn.
+* **EN**: Speed isn't always good. Precision is worth the wait. Today, choose precision.
+
+---
+
 **[2026-12-24 05:09 ICT]**
 
 * **VI**: Mỗi thói quen bắt đầu hôm nay là mỗi thói quen bạn sẽ lặp lại. Hôm nay, chọn một thói quen tốt.
