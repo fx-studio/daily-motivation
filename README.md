@@ -6,6 +6,13 @@ Mỗi 5h sáng, một câu động lực mới được tự động thêm bởi
 
 ---
 
+**[2026-12-26 05:07 ICT]**
+
+* **VI**: Code rõ ràng thắng code thông minh. Rõ ràng giúp bạn một năm kể từ bây giờ. Thông minh khiến bạn bối rối trong một tháng. Hôm nay, chọn rõ ràng.
+* **EN**: Clear code beats clever code. Clear helps you a year from now. Clever confuses you in a month. Today, choose clear.
+
+---
+
 **[2026-12-25 05:07 ICT]**
 
 * **VI**: Nhanh không phải luôn tốt. Đúng đắn chậm hơn vội vàng sai. Hôm nay, chọn đúng đắn.
