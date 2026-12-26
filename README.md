@@ -6,6 +6,13 @@ Mỗi 5h sáng, một câu động lực mới được tự động thêm bởi
 
 ---
 
+**[2026-12-27 05:07 ICT]**
+
+* **VI**: Một giờ thử học hơn một ngày lên kế hoạch. Hôm nay, không chờ—hãy bắt đầu và học từ việc làm.
+* **EN**: One hour of trying teaches more than a day of planning. Today, don't wait—start and learn from doing.
+
+---
+
 **[2026-12-26 05:07 ICT]**
 
 * **VI**: Code rõ ràng thắng code thông minh. Rõ ràng giúp bạn một năm kể từ bây giờ. Thông minh khiến bạn bối rối trong một tháng. Hôm nay, chọn rõ ràng.
