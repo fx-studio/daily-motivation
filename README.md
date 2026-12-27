@@ -6,6 +6,13 @@ Mỗi 5h sáng, một câu động lực mới được tự động thêm bởi
 
 ---
 
+**[2026-12-28 05:07 ICT]**
+
+* **VI**: Viết code dễ xóa được. Nó sẽ không tồn tại mãi mãi. Hôm nay, thiết kế để nó có thể thay đổi.
+* **EN**: Write code that's easy to delete. It won't last forever anyway. Today, design for changeability.
+
+---
+
 **[2026-12-27 05:07 ICT]**
 
 * **VI**: Một giờ thử học hơn một ngày lên kế hoạch. Hôm nay, không chờ—hãy bắt đầu và học từ việc làm.
