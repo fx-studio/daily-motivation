@@ -6,6 +6,13 @@ Mỗi 5h sáng, một câu động lực mới được tự động thêm bởi
 
 ---
 
+**[2026-12-29 05:07 ICT]**
+
+* **VI**: Bạn học dự án bằng cách đọc code, không phải document. Hôm nay, đọc một tệp bạn chưa hiểu.
+* **EN**: You learn a project by reading code, not docs. Today, read one file you don't understand.
+
+---
+
 **[2026-12-28 05:07 ICT]**
 
 * **VI**: Viết code dễ xóa được. Nó sẽ không tồn tại mãi mãi. Hôm nay, thiết kế để nó có thể thay đổi.
