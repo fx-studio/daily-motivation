@@ -6,6 +6,13 @@ Mỗi 5h sáng, một câu động lực mới được tự động thêm bởi
 
 ---
 
+**[2026-12-30 05:07 ICT]**
+
+* **VI**: Mỗi đoạn code bạn không hiểu là thiết kế chưa hoàn thành. Hôm nay, hãy hoàn thành nó.
+* **EN**: Code you don't understand is an incomplete design. Today, complete it.
+
+---
+
 **[2026-12-29 05:07 ICT]**
 
 * **VI**: Bạn học dự án bằng cách đọc code, không phải document. Hôm nay, đọc một tệp bạn chưa hiểu.
