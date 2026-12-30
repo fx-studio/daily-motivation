@@ -6,6 +6,13 @@ Mỗi 5h sáng, một câu động lực mới được tự động thêm bởi
 
 ---
 
+**[2026-12-31 05:07 ICT]**
+
+* **VI**: Review code cùng nhau và bạn sẽ bắt được những gì review một mình bỏ lỡ. Hôm nay, làm cùng nhau.
+* **EN**: Review code together and you'll catch what reviewing alone misses. Today, do it together.
+
+---
+
 **[2026-12-30 05:07 ICT]**
 
 * **VI**: Mỗi đoạn code bạn không hiểu là thiết kế chưa hoàn thành. Hôm nay, hãy hoàn thành nó.
