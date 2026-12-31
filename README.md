@@ -6,6 +6,13 @@ Mỗi 5h sáng, một câu động lực mới được tự động thêm bởi
 
 ---
 
+**[2027-01-01 05:07 ICT]**
+
+* **VI**: Những yêu cầu vô hạn không bao giờ kết thúc. Thêm một ràng buộc—một bộ nhớ, một dòng thời gian, một người dùng—rồi thiết kế tốt lên. Hôm nay, giới hạn một thứ.
+* **EN**: Unlimited requirements never end. Add one constraint—a memory limit, a deadline, one user—and design becomes clear. Today, limit one thing.
+
+---
+
 **[2026-12-31 05:07 ICT]**
 
 * **VI**: Review code cùng nhau và bạn sẽ bắt được những gì review một mình bỏ lỡ. Hôm nay, làm cùng nhau.
